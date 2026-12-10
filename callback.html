@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>Tesla auth callback</title>
+<body style="font-family:sans-serif;max-width:40em;margin:2em auto">
+<h3>Tesla authorization callback</h3>
+<p>Copy this code (valid only a few minutes) and paste it into the helper script:</p>
+<pre id="o" style="white-space:pre-wrap;word-break:break-all;background:#eee;padding:1em"></pre>
+<script>
+var p=new URLSearchParams(location.search);
+document.getElementById('o').textContent = p.get('code') ? ('code='+p.get('code')+'\nstate='+p.get('state')) : ('No code. '+location.search);
+</script>
